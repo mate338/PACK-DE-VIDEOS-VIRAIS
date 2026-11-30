@@ -4,7 +4,7 @@ document.addEventListener("DOMContentLoaded", () => {
   // CHECKOUT
   // =====================================================
 
-  const CHECKOUT_URL = "https://pay.hotmart.com/H107721724X";
+  const CHECKOUT_URL = "https://pay.cakto.com.br/9pp2tt5_1135911";
 
   const checkoutButtons =
     document.querySelectorAll(".btn-checkout");
