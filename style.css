@@ -2739,3 +2739,108 @@ background-attachment: fixed !important;
     background-attachment: scroll !important;
   }
 }
+
+/* =========================================================
+   VIRALMAX - TRANSPARÊNCIA GLOBAL / GLASSMORPHISM
+========================================================= */
+
+/* SEÇÕES PRINCIPAIS */
+.trust-bar,
+.benefits-section,
+.niches-section,
+.how-section,
+.offer-section {
+    background: transparent !important;
+}
+
+/* FUNDOS DAS SEÇÕES COM GRADIENTES */
+.benefits-section,
+.offer-section {
+    background-image: none !important;
+}
+
+/* CARTÕES TRANSPARENTES */
+.feature-card,
+.niche-card,
+.step-card,
+.comparison-card,
+.faq-item {
+    background: rgba(12, 5, 22, 0.48) !important;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+
+    border: 1px solid rgba(255, 255, 255, 0.13) !important;
+}
+
+/* COMPARAÇÃO */
+.comparison-before {
+    background: rgba(80, 10, 35, 0.38) !important;
+}
+
+.comparison-after {
+    background: rgba(65, 35, 5, 0.38) !important;
+}
+
+/* BARRA DE CONFIANÇA */
+.trust-bar {
+    background: rgba(10, 5, 20, 0.38) !important;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+}
+
+/* CARTÃO DE OFERTA */
+.offer-box {
+    background: rgba(15, 5, 25, 0.48) !important;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+/* ÁREA DO PREÇO */
+.offer-price-box {
+    background: rgba(30, 10, 35, 0.35) !important;
+}
+
+/* PERGUNTAS FREQUENTES */
+.faq-item {
+    background: rgba(15, 5, 25, 0.48) !important;
+}
+
+/* MOCKUP DO CELULAR */
+.phone-screen {
+    background: rgba(10, 5, 20, 0.65) !important;
+}
+
+/* HERO - DEIXAR O FUNDO MAIS VISÍVEL */
+.hero::before {
+    background: linear-gradient(
+        to right,
+        rgba(7, 7, 7, 0.38),
+        rgba(7, 7, 7, 0.25),
+        rgba(7, 7, 7, 0.12)
+    ) !important;
+}
+
+/* CARTÕES COM EFEITO AO PASSAR O MOUSE */
+.feature-card:hover,
+.niche-card:hover,
+.step-card:hover {
+    background: rgba(25, 8, 35, 0.55) !important;
+    border-color: rgba(255, 46, 196, 0.4) !important;
+}
+
+/* BORDAS COM IDENTIDADE VISUAL */
+.offer-box,
+.faq-item,
+.feature-card,
+.step-card,
+.niche-card {
+    border-color: rgba(255, 46, 196, 0.20) !important;
+}
+
+/* GARANTIR QUE O FUNDO GLOBAL CONTINUE VISÍVEL */
+body {
+    background-attachment: fixed;
+    background-position: center top;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
