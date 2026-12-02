@@ -13,23 +13,27 @@
   --bg-soft: #0d0d0d;
   --bg-card: #111111;
 
-  --yellow: #ffd21a;
-  --yellow-2: #ffb800;
-  --gold: #d99b00;
+  --yellow: #ffe600;
+  --yellow-2: #ff9d00;
+  --gold: #ffb800;
 
   --white: #ffffff;
   --text: #eeeeee;
   --muted: #a8a8a8;
 
-  --red: #ff2b2b;
-  --green: #29d46b;
+  --red: #ff2b91;
+  --green: #39e7ff;
 
-  --border: rgba(255, 210, 26, 0.16);
-  --border-strong: rgba(255, 210, 26, 0.32);
+  --border: rgba(255, 46, 190, 0.22);
+  --border-strong: rgba(174, 60, 255, 0.48);
+
+  --pink: #ff2ec4;
+  --purple: #8b35ff;
+  --blue: #38d9ff;
 
   --shadow-yellow:
-    0 0 18px rgba(255, 210, 26, 0.18),
-    0 0 50px rgba(255, 184, 0, 0.08);
+    0 0 18px rgba(255, 46, 196, 0.22),
+    0 0 50px rgba(139, 53, 255, 0.14);
 
   --container: 1180px;
 }
@@ -40,18 +44,8 @@ html {
 
 body {
   font-family: "Montserrat", sans-serif;
-
-  background-image:
-    linear-gradient(
-      rgba(5, 5, 5, 0.48),
-      rgba(5, 5, 5, 0.62)
-    ),
-    url("background-pc.png");
-
-  background-size: cover;
-  background-position: center top;
-  background-repeat: no-repeat;
-  background-attachment: fixed;
+background-position: center top;
+background-attachment: fixed;
 
   color: var(--text);
   line-height: 1.6;
@@ -513,8 +507,7 @@ button {
 
 .trust-bar {
   background: rgba(10, 10, 10, 0.88);
-  backdrop-filter: blur(4px);
-  border-top: 1px solid rgba(255, 255, 255, 0.04);
+border-top: 1px solid rgba(255, 255, 255, 0.04);
   border-bottom: 1px solid rgba(255, 255, 255, 0.05);
 }
 
@@ -565,7 +558,6 @@ button {
       rgba(255, 210, 26, 0.07),
       transparent 38%
     );
-  backdrop-filter: blur(2px);
 }
 
 .benefits-grid {
@@ -642,8 +634,7 @@ button {
 
 .niches-section {
   background: rgba(9, 9, 9, 0.82);
-  backdrop-filter: blur(3px);
-  border-top: 1px solid rgba(255, 255, 255, 0.04);
+border-top: 1px solid rgba(255, 255, 255, 0.04);
   border-bottom: 1px solid rgba(255, 255, 255, 0.04);
 }
 
@@ -943,9 +934,7 @@ button {
   border-radius: 50%;
 
   background: rgba(0, 0, 0, 0.55);
-  backdrop-filter: blur(4px);
-
-  color: var(--white);
+color: var(--white);
 }
 
 .video-1 {
@@ -985,7 +974,6 @@ button {
 
 .how-section {
   background: rgba(9, 9, 9, 0.84);
-  backdrop-filter: blur(3px);
 }
 
 .steps-grid {
@@ -1314,9 +1302,7 @@ button {
       rgba(11, 11, 11, 0.88),
       rgba(8, 8, 8, 0.94)
     );
-  backdrop-filter: blur(3px);
-
-  border-top: 1px solid rgba(255, 210, 26, 0.08);
+border-top: 1px solid rgba(255, 210, 26, 0.08);
 }
 
 .final-cta-glow {
@@ -1428,9 +1414,7 @@ footer {
   padding: 10px 12px;
 
   background: rgba(6, 6, 6, 0.94);
-  backdrop-filter: blur(14px);
-
-  border-top: 1px solid rgba(255, 210, 26, 0.2);
+border-top: 1px solid rgba(255, 210, 26, 0.2);
 
   box-shadow:
     0 -15px 40px rgba(0, 0, 0, 0.45);
@@ -1545,12 +1529,7 @@ footer {
   body {
     padding-bottom: 72px;
 
-    background-image:
-      linear-gradient(
-        rgba(5, 5, 5, 0.50),
-        rgba(5, 5, 5, 0.66)
-      ),
-      url("background-mobile.png");
+    
 
     background-size: cover;
     background-position: center top;
@@ -1846,12 +1825,7 @@ footer {
 body {
   font-family: "Montserrat", sans-serif;
 
-  background-image:
-    linear-gradient(
-      rgba(5, 5, 5, 0.18),
-      rgba(5, 5, 5, 0.28)
-    ),
-    url("background-pc.png");
+  
 
   background-size: cover;
   background-position: center top;
@@ -1891,11 +1865,7 @@ body {
 
 .trust-bar {
   background: rgba(7, 7, 7, 0.55);
-
-  backdrop-filter: blur(4px);
-  -webkit-backdrop-filter: blur(4px);
-
-  border-top: 1px solid rgba(255, 210, 26, 0.12);
+border-top: 1px solid rgba(255, 210, 26, 0.12);
   border-bottom: 1px solid rgba(255, 210, 26, 0.12);
 }
 
@@ -1910,9 +1880,6 @@ body {
       rgba(8, 8, 8, 0.28),
       rgba(8, 8, 8, 0.36)
     );
-
-  backdrop-filter: blur(1px);
-  -webkit-backdrop-filter: blur(1px);
 }
 
 
@@ -1952,11 +1919,7 @@ body {
 
 .niches-section {
   background: rgba(7, 7, 7, 0.32);
-
-  backdrop-filter: blur(1px);
-  -webkit-backdrop-filter: blur(1px);
-
-  border-top: 1px solid rgba(255, 210, 26, 0.10);
+border-top: 1px solid rgba(255, 210, 26, 0.10);
   border-bottom: 1px solid rgba(255, 210, 26, 0.10);
 }
 
@@ -1972,9 +1935,6 @@ body {
 
   box-shadow:
     0 10px 25px rgba(0, 0, 0, 0.20);
-
-  backdrop-filter: blur(4px);
-  -webkit-backdrop-filter: blur(4px);
 }
 
 .niche-card:hover {
@@ -2017,9 +1977,6 @@ body {
 
 .how-section {
   background: rgba(7, 7, 7, 0.34);
-
-  backdrop-filter: blur(1px);
-  -webkit-backdrop-filter: blur(1px);
 }
 
 
@@ -2031,11 +1988,7 @@ body {
   background: rgba(10, 10, 10, 0.76);
 
   border: 1px solid rgba(255, 210, 26, 0.14);
-
-  backdrop-filter: blur(4px);
-  -webkit-backdrop-filter: blur(4px);
-
-  box-shadow:
+box-shadow:
     0 10px 28px rgba(0, 0, 0, 0.22);
 }
 
@@ -2060,11 +2013,7 @@ body {
       rgba(10, 10, 10, 0.76),
       rgba(20, 17, 5, 0.72)
     );
-
-  backdrop-filter: blur(6px);
-  -webkit-backdrop-filter: blur(6px);
-
-  border: 1px solid rgba(255, 210, 26, 0.35);
+border: 1px solid rgba(255, 210, 26, 0.35);
 }
 
 .offer-price-box {
@@ -2083,11 +2032,7 @@ body {
 
 .faq-item {
   background: rgba(10, 10, 10, 0.78);
-
-  backdrop-filter: blur(5px);
-  -webkit-backdrop-filter: blur(5px);
-
-  border: 1px solid rgba(255, 210, 26, 0.13);
+border: 1px solid rgba(255, 210, 26, 0.13);
 }
 
 .faq-item.active {
@@ -2111,11 +2056,7 @@ body {
       rgba(7, 7, 7, 0.38),
       rgba(7, 7, 7, 0.52)
     );
-
-  backdrop-filter: blur(2px);
-  -webkit-backdrop-filter: blur(2px);
-
-  border-top: 1px solid rgba(255, 210, 26, 0.16);
+border-top: 1px solid rgba(255, 210, 26, 0.16);
 }
 
 
@@ -2127,11 +2068,7 @@ footer {
   padding: 28px 0 95px;
 
   background: rgba(5, 5, 5, 0.72);
-
-  backdrop-filter: blur(5px);
-  -webkit-backdrop-filter: blur(5px);
-
-  border-top: 1px solid rgba(255, 210, 26, 0.10);
+border-top: 1px solid rgba(255, 210, 26, 0.10);
 }
 
 
@@ -2223,10 +2160,7 @@ footer {
   .niches-section,
   .how-section {
     background: rgba(7, 7, 7, 0.18) !important;
-
-    backdrop-filter: none !important;
-    -webkit-backdrop-filter: none !important;
-  }
+}
 
 
   /* =====================================================
@@ -2238,10 +2172,7 @@ footer {
   .faq-item,
   .niche-card {
     background: rgba(8, 8, 8, 0.76) !important;
-
-    backdrop-filter: blur(3px);
-    -webkit-backdrop-filter: blur(3px);
-  }
+}
 
 
   /* =====================================================
@@ -2250,10 +2181,7 @@ footer {
 
   .trust-bar {
     background: rgba(7, 7, 7, 0.46) !important;
-
-    backdrop-filter: blur(3px);
-    -webkit-backdrop-filter: blur(3px);
-  }
+}
 
 
   /* =====================================================
@@ -2285,10 +2213,7 @@ footer {
 
   .final-cta {
     background: rgba(7, 7, 7, 0.24) !important;
-
-    backdrop-filter: none !important;
-    -webkit-backdrop-filter: none !important;
-  }
+}
 
 
   /* =====================================================
@@ -2302,28 +2227,6 @@ footer {
 }
 
 
-/* =========================================================
-   CELULARES MENORES
-========================================================= */
-
-@media (max-width: 420px) {
-
-  body::before {
-    background-image:
-      linear-gradient(
-        rgba(0, 0, 0, 0.36),
-        rgba(0, 0, 0, 0.48)
-      ),
-      url("background-mobile.png");
-
-    background-size: 100% auto;
-
-    background-position: center top;
-
-    background-repeat: no-repeat;
-  }
-
-}
 /* Bônus GTA 6 */
 .bonus-section { padding: 90px 0; background: #0d0b11; }
 .bonus-grid { display: grid; grid-template-columns: 1fr minmax(260px, 420px); align-items: center; gap: 64px; }
@@ -2348,3 +2251,491 @@ footer {
 .video-grid .video-5 { background-position: 0% 100%; }
 .video-grid .video-6 { background-position: 100% 100%; }
 .video-grid .video-item span { width: 34px; height: 34px; font-size: 12px; background: rgba(0,0,0,.55); border: 1px solid rgba(255,255,255,.55); }
+
+
+/* =========================================================
+   VIRALMAX NEON UPDATE
+   Purple / magenta / cyan with yellow offer accents
+========================================================= */
+
+body {
+  background-color: #070414;
+  
+}
+
+@media (max-width: 700px) {
+  body {
+    
+  }
+}
+
+.hero::before {
+  background:
+    linear-gradient(
+      180deg,
+      rgba(7, 4, 22, 0.30) 0%,
+      rgba(8, 3, 20, 0.46) 55%,
+      rgba(5, 3, 15, 0.72) 100%
+    );
+}
+
+.hero-grid,
+.section-heading,
+.niche-card,
+.feature-card,
+.offer-box,
+.faq-item,
+.step-card {
+  position: relative;
+}
+
+.hero h1 span,
+.section-heading h2 span,
+.section-kicker {
+  text-shadow:
+    0 0 12px rgba(255, 46, 196, 0.25),
+    0 0 30px rgba(139, 53, 255, 0.18);
+}
+
+.hero-benefit .benefit-icon,
+.trust-icon {
+  color: var(--pink);
+  text-shadow: 0 0 14px rgba(255, 46, 196, 0.4);
+}
+
+.btn-primary,
+.btn-final,
+.mobile-sticky-cta a {
+  box-shadow:
+    0 0 18px rgba(255, 230, 0, 0.28),
+    0 0 42px rgba(255, 46, 196, 0.18);
+}
+
+.btn-primary:hover,
+.btn-final:hover {
+  box-shadow:
+    0 0 24px rgba(255, 230, 0, 0.42),
+    0 0 55px rgba(255, 46, 196, 0.28);
+}
+
+.niches-section.pack-content-section {
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(139, 53, 255, 0.14), transparent 55%),
+    linear-gradient(180deg, rgba(8, 4, 22, 0.94), rgba(5, 4, 16, 0.96));
+  border-top: 1px solid rgba(255, 46, 196, 0.24);
+  border-bottom: 1px solid rgba(56, 217, 255, 0.16);
+}
+
+.pack-content-section .section-kicker {
+  color: var(--pink);
+}
+
+.pack-content-section .section-heading h2 span {
+  color: var(--yellow);
+}
+
+.pack-content-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.pack-content-grid .niche-card {
+  min-height: 156px;
+  background:
+    linear-gradient(145deg, rgba(28, 14, 48, 0.92), rgba(10, 8, 24, 0.96));
+  border: 1px solid rgba(174, 60, 255, 0.28);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.035);
+}
+
+.pack-content-grid .niche-card:nth-child(3n + 1) {
+  border-color: rgba(255, 46, 196, 0.32);
+}
+
+.pack-content-grid .niche-card:nth-child(3n + 2) {
+  border-color: rgba(56, 217, 255, 0.25);
+}
+
+.pack-content-grid .niche-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--pink);
+  box-shadow:
+    0 0 18px rgba(255, 46, 196, 0.16),
+    0 0 35px rgba(139, 53, 255, 0.14);
+}
+
+.pack-content-grid .niche-card span {
+  filter: drop-shadow(0 0 8px rgba(255, 46, 196, 0.32));
+}
+
+.pack-content-grid .niche-card strong {
+  font-size: 0.88rem;
+  line-height: 1.35;
+  color: #fff;
+}
+
+.pack-content-grid .niche-card small {
+  display: block;
+  margin-top: 7px;
+  color: #bdb4d3;
+  font-size: 0.72rem;
+  line-height: 1.45;
+}
+
+.pack-content-grid .niche-card-highlight {
+  background:
+    linear-gradient(145deg, rgba(255, 46, 196, 0.15), rgba(139, 53, 255, 0.10));
+  border-color: rgba(255, 230, 0, 0.42);
+}
+
+.pack-content-grid .niche-card-highlight span {
+  background: linear-gradient(135deg, var(--pink), var(--purple));
+  color: #fff;
+}
+
+.pack-creators {
+  max-width: 900px;
+  margin: 34px auto 0;
+  padding: 24px 28px;
+  border: 1px solid rgba(255, 46, 196, 0.22);
+  border-radius: 18px;
+  background: rgba(12, 7, 28, 0.72);
+  text-align: center;
+}
+
+.pack-creators p {
+  color: #c9c1dc;
+  font-size: 0.88rem;
+  line-height: 1.75;
+  margin: 5px 0;
+}
+
+.pack-creators p strong {
+  color: #fff;
+}
+
+.pack-creators .pack-content-note {
+  color: var(--blue);
+  font-weight: 700;
+  margin-top: 12px;
+}
+
+@media (max-width: 1024px) {
+  .pack-content-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .pack-content-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 11px;
+  }
+
+  .pack-content-grid .niche-card {
+    min-height: 142px;
+    padding: 13px 10px;
+  }
+
+  .pack-content-grid .niche-card strong {
+    font-size: 0.78rem;
+  }
+
+  .pack-content-grid .niche-card small {
+    font-size: 0.66rem;
+  }
+
+  .pack-creators {
+    margin-top: 24px;
+    padding: 19px 16px;
+  }
+
+  .pack-creators p {
+    font-size: 0.78rem;
+  }
+}
+
+@media (max-width: 420px) {
+  .pack-content-grid {
+    gap: 9px;
+  }
+
+  .pack-content-grid .niche-card {
+    min-height: 136px;
+  }
+}
+
+
+/* =========================================================
+   VIRALMAX — CORREÇÃO VISUAL FINAL
+   Substitui o fundo antigo amarelo/gamer por neon roxo, rosa e azul.
+   Amarelo permanece apenas como cor de destaque da oferta/CTA.
+========================================================= */
+
+:root {
+  --yellow: #ffe600;
+  --yellow-2: #ffb800;
+  --gold: #ffb800;
+  --red: #ff2ec4;
+  --green: #39e7ff;
+  --pink: #ff2ec4;
+  --purple: #8b35ff;
+  --blue: #38d9ff;
+  --border: rgba(255, 46, 196, 0.24);
+  --border-strong: rgba(139, 53, 255, 0.55);
+  --shadow-yellow:
+    0 0 18px rgba(255, 46, 196, 0.24),
+    0 0 48px rgba(139, 53, 255, 0.18);
+}
+
+/* Remove a imagem antiga de fundo amarelo que continuava dominando a página. */
+html,
+body {
+  background-color: #070414 !important;
+}
+
+body {
+  background-image:
+    radial-gradient(ellipse at 10% 8%, rgba(139, 53, 255, 0.34), transparent 34%),
+    radial-gradient(ellipse at 88% 20%, rgba(255, 35, 185, 0.25), transparent 32%),
+    radial-gradient(ellipse at 52% 58%, rgba(30, 75, 190, 0.13), transparent 42%),
+    linear-gradient(180deg, #080419 0%, #060311 52%, #090416 100%) !important;
+background-position: center !important;
+background-attachment: scroll !important;
+}
+
+/* Hero principal */
+.hero {
+  background:
+    radial-gradient(ellipse at 72% 45%, rgba(139, 53, 255, 0.22), transparent 38%),
+    radial-gradient(ellipse at 90% 70%, rgba(255, 46, 196, 0.16), transparent 35%),
+    linear-gradient(135deg, #090419 0%, #100622 48%, #080416 100%) !important;
+  border-bottom: 1px solid rgba(255, 46, 196, 0.26) !important;
+}
+
+.hero::before {
+  background:
+    linear-gradient(90deg, rgba(5, 3, 16, 0.78) 0%, rgba(8, 4, 23, 0.38) 52%, rgba(7, 3, 18, 0.12) 100%) !important;
+}
+
+.hero-glow-1 {
+  background: rgba(255, 46, 196, 0.24) !important;
+}
+
+.hero-glow-2 {
+  background: rgba(139, 53, 255, 0.25) !important;
+}
+
+.hero h1 span,
+.section-heading h2 span {
+  color: #ff2ec4 !important;
+  text-shadow: 0 0 14px rgba(255, 46, 196, 0.36), 0 0 34px rgba(139, 53, 255, 0.24) !important;
+}
+
+.eyebrow,
+.section-kicker {
+  color: #ff58d0 !important;
+}
+
+.eyebrow {
+  background: rgba(255, 46, 196, 0.09) !important;
+  border-color: rgba(255, 46, 196, 0.38) !important;
+  box-shadow: 0 0 18px rgba(255, 46, 196, 0.10);
+}
+
+.eyebrow-dot {
+  background: #ff2ec4 !important;
+  box-shadow: 0 0 12px #ff2ec4 !important;
+}
+
+/* Product image frame and badges */
+.hero-image-card,
+.hero-image-area,
+.hero-image-badge {
+  border-color: rgba(255, 46, 196, 0.42) !important;
+}
+
+.hero-image-card {
+  box-shadow:
+    0 0 22px rgba(139, 53, 255, 0.22),
+    0 0 60px rgba(255, 46, 196, 0.12) !important;
+}
+
+.hero-image-badge {
+  box-shadow: 0 0 24px rgba(255, 46, 196, 0.28) !important;
+}
+
+/* Todas as seções com atmosfera escura neon, sem o fundo amarelo antigo */
+.section,
+.benefits-section,
+.niches-section,
+.time-section,
+.steps-section,
+.offer-section,
+.faq-section {
+  background-color: transparent !important;
+}
+
+.niches-section,
+.pack-content-section {
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(139, 53, 255, 0.19), transparent 55%),
+    linear-gradient(180deg, rgba(12, 5, 30, 0.96), rgba(6, 3, 18, 0.98)) !important;
+  border-top: 1px solid rgba(255, 46, 196, 0.24) !important;
+  border-bottom: 1px solid rgba(56, 217, 255, 0.14) !important;
+}
+
+/* Cards */
+.niche-card,
+.feature-card,
+.step-card,
+.faq-item,
+.offer-box {
+  background: linear-gradient(145deg, rgba(24, 11, 43, 0.94), rgba(8, 6, 22, 0.97)) !important;
+  border-color: rgba(139, 53, 255, 0.30) !important;
+}
+
+.niche-card:hover,
+.feature-card:hover,
+.step-card:hover {
+  border-color: rgba(255, 46, 196, 0.66) !important;
+  box-shadow:
+    0 0 18px rgba(255, 46, 196, 0.16),
+    0 0 36px rgba(139, 53, 255, 0.13) !important;
+}
+
+.pack-content-grid .niche-card {
+  background: linear-gradient(145deg, rgba(24, 11, 43, 0.94), rgba(8, 6, 22, 0.97)) !important;
+  border-color: rgba(139, 53, 255, 0.34) !important;
+}
+
+.pack-content-grid .niche-card:nth-child(3n + 1) {
+  border-color: rgba(255, 46, 196, 0.36) !important;
+}
+
+.pack-content-grid .niche-card:nth-child(3n + 2) {
+  border-color: rgba(56, 217, 255, 0.30) !important;
+}
+
+.pack-content-grid .niche-card-highlight {
+  background: linear-gradient(145deg, rgba(255, 46, 196, 0.14), rgba(139, 53, 255, 0.13)) !important;
+  border-color: rgba(255, 230, 0, 0.45) !important;
+}
+
+/* Buttons: yellow CTA is retained as a deliberate contrast with the neon theme */
+.btn-primary,
+.btn-final,
+.mobile-sticky-cta a,
+.sticky-button {
+  background: linear-gradient(135deg, #fff200 0%, #ffc400 55%, #ff9d00 100%) !important;
+  color: #080414 !important;
+  border: 1px solid rgba(255, 255, 255, 0.36) !important;
+  box-shadow:
+    0 0 18px rgba(255, 230, 0, 0.24),
+    0 0 42px rgba(255, 46, 196, 0.22) !important;
+}
+
+.btn-primary:hover,
+.btn-final:hover,
+.mobile-sticky-cta a:hover,
+.sticky-button:hover {
+  box-shadow:
+    0 0 24px rgba(255, 230, 0, 0.38),
+    0 0 54px rgba(255, 46, 196, 0.30) !important;
+}
+
+/* Preço e oferta */
+.offer-price,
+.offer-price strong,
+.price-value,
+.price {
+  color: #ffe600 !important;
+  text-shadow: 0 0 16px rgba(255, 230, 0, 0.20);
+}
+
+.offer-content,
+.offer-price-box {
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(139, 53, 255, 0.17), transparent 65%),
+    linear-gradient(145deg, rgba(18, 7, 35, 0.96), rgba(7, 4, 18, 0.98)) !important;
+  border-color: rgba(255, 46, 196, 0.34) !important;
+}
+
+/* Segurança, benefícios e rodapé */
+.trust-item,
+.hero-benefit,
+.pack-creators {
+  border-color: rgba(255, 46, 196, 0.22) !important;
+}
+
+.trust-icon,
+.benefit-icon {
+  color: #ff58d0 !important;
+}
+
+.pack-creators {
+  background: rgba(12, 5, 30, 0.78) !important;
+  border-color: rgba(255, 46, 196, 0.28) !important;
+}
+
+.pack-creators .pack-content-note {
+  color: #38d9ff !important;
+}
+
+.faq-item.active,
+.faq-item:hover {
+  border-color: rgba(255, 46, 196, 0.44) !important;
+}
+
+/* Mobile */
+@media (max-width: 700px) {
+  body {
+    background-image:
+      radial-gradient(ellipse at 12% 5%, rgba(139, 53, 255, 0.30), transparent 40%),
+      radial-gradient(ellipse at 88% 22%, rgba(255, 35, 185, 0.22), transparent 38%),
+      linear-gradient(180deg, #080419 0%, #060311 52%, #090416 100%) !important;
+  }
+
+  .hero {
+    background:
+      radial-gradient(ellipse at 70% 50%, rgba(139, 53, 255, 0.20), transparent 42%),
+      linear-gradient(180deg, #090419 0%, #100622 55%, #080416 100%) !important;
+  }
+
+  .hero::before {
+    background: linear-gradient(180deg, rgba(5, 3, 16, 0.20), rgba(5, 3, 16, 0.62)) !important;
+  }
+}
+
+
+/* =========================================================
+   VIRALMAX BACKGROUND IMAGES — FINAL OVERRIDE
+   Desktop: landscape neon city | Mobile: original portrait image
+========================================================= */
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  background-color: #070414 !important;
+background-position: center top !important;
+background-attachment: fixed !important;
+}
+
+/* Keep section backgrounds translucent so the neon artwork remains visible */
+.section,
+.hero,
+.niches-section,
+.pack-content-section {
+  background-color: transparent;
+}
+
+@media (max-width: 700px) {
+  body {
+    
+    background-size: cover !important;
+    background-position: center top !important;
+    background-repeat: no-repeat !important;
+    background-attachment: scroll !important;
+  }
+}
