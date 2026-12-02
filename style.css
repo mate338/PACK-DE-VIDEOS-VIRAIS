@@ -2854,3 +2854,32 @@ body {
 .hero {
     background-color: transparent !important;
 }
+
+/* =========================================
+   VIRALMAX - CORREÇÃO DEFINITIVA DO TOPO
+   ========================================= */
+
+/* Remove a camada escura do topo */
+.hero::before {
+    display: none !important;
+    content: none !important;
+}
+
+/* Impede que o topo crie um fundo escuro */
+.hero {
+    background-color: transparent !important;
+}
+
+/* Mantém o fundo geral visível */
+body {
+    background-attachment: fixed !important;
+    background-position: center top !important;
+    background-repeat: no-repeat !important;
+    background-size: cover !important;
+}
+
+/* Remove fundos sólidos das áreas principais */
+.hero,
+.hero-grid {
+    background-color: transparent !important;
+}
