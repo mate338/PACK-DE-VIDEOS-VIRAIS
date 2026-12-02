@@ -2883,3 +2883,36 @@ body {
 .hero-grid {
     background-color: transparent !important;
 }
+
+/* =========================================================
+   VIRALMAX — CORREÇÃO FINAL DO FUNDO DO TOPO
+   Remove o gradiente escuro do HERO e deixa aparecer
+   o fundo neon geral da página.
+========================================================= */
+
+.hero {
+  background: transparent !important;
+  background-color: transparent !important;
+}
+
+.hero::before {
+  display: none !important;
+  content: none !important;
+  background: none !important;
+}
+
+/* Garante que o conteúdo do topo fique acima do fundo */
+.hero-grid,
+.hero-content,
+.hero-image-area {
+  position: relative;
+  z-index: 2;
+}
+
+/* Mantém o fundo geral da página visível */
+body {
+  background-color: #070414 !important;
+  background-position: center top !important;
+  background-repeat: no-repeat !important;
+  background-size: cover !important;
+}
