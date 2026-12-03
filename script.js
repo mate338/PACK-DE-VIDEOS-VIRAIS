@@ -4,7 +4,7 @@ document.addEventListener("DOMContentLoaded", () => {
   // CHECKOUT
   // =====================================================
 
-  const CHECKOUT_URL = "https://pay.cakto.com.br/9pp2tt5_1135911";
+  const CHECKOUT_URL = "https://ggcheckout.app/checkout/v2/68jukSn0BPyQ8z1Pe9wMNH";
 
   const checkoutButtons =
     document.querySelectorAll(".btn-checkout");
